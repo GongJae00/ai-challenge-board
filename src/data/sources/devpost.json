@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-11-28T07:45:00.455Z",
+  "retrievedAt": "2026-11-28T19:58:58.106Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -18,6 +18,25 @@
           "label": null,
           "at": "2028-03-27T16:00:00.000Z",
           "zone": "America/New_York"
+        }
+      ]
+    },
+    {
+      "id": "devpost:29914",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Women in Data 2026",
+      "organizer": "women in data",
+      "conference": null,
+      "url": "https://women-in-data-2026.devpost.com/",
+      "sourceUrl": "https://women-in-data-2026.devpost.com/",
+      "opensAt": "2026-12-14T23:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-18T16:00:00.000Z",
+          "zone": "Europe/Amsterdam"
         }
       ]
     },

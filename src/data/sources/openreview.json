@@ -1,51 +1,7 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-11-28T07:45:00.455Z",
+  "retrievedAt": "2026-11-28T19:58:58.106Z",
   "listings": [
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/A2NetOps",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "AAAI-27 Workshop on Agents for Autonomous Network Operations: Causal Reasoning, Uncertainty, and Safe Action",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://a2netops.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FA2NetOps",
-      "opensAt": "2026-10-16T12:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-11-28T11:59:00.000Z",
-          "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/Agentic_Labs",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "Agentic Laboratories: Coordinating AI Scientists for Autonomous Physical Experimentation",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://siavashhkh.github.io/agentic-labs-aaai27/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FAgentic_Labs",
-      "opensAt": "2026-10-16T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-11-28T11:00:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
       "source": "openreview",
@@ -135,50 +91,6 @@
       ]
     },
     {
-      "id": "openreview:AAAI.org/2027/Workshop/LAUT",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "AAAI-27 Workshop on LLM Agents Under Threat in Cyberspace",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://llm-agents-under-threat.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FLAUT",
-      "opensAt": "2026-10-20T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-11-28T11:59:00.000Z",
-          "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/LoyalAgents",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "Who Does Your AI Agent Work For? A Workshop on Loyal Agents",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://loyalagents.github.io/aaai27/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FLoyalAgents",
-      "opensAt": "2026-10-16T12:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-11-28T11:59:00.000Z",
-          "zone": "AoE"
-        }
-      ]
-    },
-    {
       "id": "openreview:AAAI.org/2027/Workshop/MATH4AI",
       "source": "openreview",
       "kind": "cfp",
@@ -217,7 +129,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-11-28T11:59:00.000Z",
+          "at": "2026-12-19T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
