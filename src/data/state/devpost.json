@@ -198,17 +198,6 @@
     }
   },
   {
-    "id": 31826,
-    "dates": "Nov 21 - 28, 2026",
-    "checkedAt": "2026-11-26T08:13:07.631Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-11-28T23:00:00.000Z",
-      "zone": "America/Los_Angeles"
-    }
-  },
-  {
     "id": 31827,
     "dates": "Feb 06 - 13, 2027",
     "checkedAt": "2026-11-28T07:45:00.455Z",
@@ -481,6 +470,17 @@
       "label": null,
       "at": "2026-12-03T05:00:00.000Z",
       "zone": "America/New_York"
+    }
+  },
+  {
+    "id": 32248,
+    "dates": "Nov 29 - Dec 05, 2026",
+    "checkedAt": "2026-11-29T07:21:46.636Z",
+    "deadline": {
+      "kind": "submission",
+      "label": null,
+      "at": "2026-12-05T07:45:00.000Z",
+      "zone": "America/Los_Angeles"
     }
   },
   {
