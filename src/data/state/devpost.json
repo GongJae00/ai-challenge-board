@@ -79,7 +79,7 @@
   {
     "id": 31148,
     "dates": "Apr 02 - 03, 2027",
-    "checkedAt": "2026-11-27T08:24:37.110Z",
+    "checkedAt": "2026-12-01T01:57:18.402Z",
     "deadline": {
       "kind": "submission",
       "label": null,
@@ -165,17 +165,6 @@
     }
   },
   {
-    "id": 31775,
-    "dates": "Nov 18 - 30, 2026",
-    "checkedAt": "2026-11-27T08:24:37.110Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-11-30T15:00:00.000Z",
-      "zone": "Asia/Karachi"
-    }
-  },
-  {
     "id": 31787,
     "dates": "Nov 01 - Dec 26, 2026",
     "checkedAt": "2026-11-28T07:45:00.455Z",
@@ -184,17 +173,6 @@
       "label": null,
       "at": "2026-12-26T22:00:00.000Z",
       "zone": "America/New_York"
-    }
-  },
-  {
-    "id": 31808,
-    "dates": "Nov 11 - 30, 2026",
-    "checkedAt": "2026-11-29T20:29:09.295Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-11-30T22:00:00.000Z",
-      "zone": "America/Los_Angeles"
     }
   },
   {
@@ -233,7 +211,7 @@
   {
     "id": 31907,
     "dates": "Oct 27 - Dec 09, 2026",
-    "checkedAt": "2026-11-27T08:24:37.110Z",
+    "checkedAt": "2026-12-01T01:57:18.402Z",
     "deadline": {
       "kind": "submission",
       "label": null,
@@ -332,7 +310,7 @@
   {
     "id": 32031,
     "dates": "Jan 01 - 15, 2027",
-    "checkedAt": "2026-11-27T08:24:37.110Z",
+    "checkedAt": "2026-12-01T01:57:18.402Z",
     "deadline": {
       "kind": "submission",
       "label": null,
@@ -418,20 +396,9 @@
     }
   },
   {
-    "id": 32222,
-    "dates": "Nov 26 - 30, 2026",
-    "checkedAt": "2026-11-30T08:13:47.143Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-11-30T22:00:00.000Z",
-      "zone": "Asia/Karachi"
-    }
-  },
-  {
     "id": 32225,
     "dates": "Dec 09, 2026",
-    "checkedAt": "2026-11-27T21:14:23.143Z",
+    "checkedAt": "2026-12-01T01:57:18.402Z",
     "deadline": {
       "kind": "submission",
       "label": null,

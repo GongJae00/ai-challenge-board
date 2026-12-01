@@ -1,7 +1,45 @@
 {
   "source": "grandchallenge",
-  "retrievedAt": "2026-11-30T08:13:47.143Z",
+  "retrievedAt": "2026-12-01T01:57:18.402Z",
   "listings": [
+    {
+      "id": "grandchallenge:cobra2026",
+      "source": "grandchallenge",
+      "kind": "challenge",
+      "title": "Cone-beam CT reconstruction for radiation therapy challenge",
+      "organizer": null,
+      "conference": null,
+      "url": "https://cobra2026.grand-challenge.org/",
+      "sourceUrl": "https://cobra2026.grand-challenge.org/",
+      "opensAt": null,
+      "deadlines": [
+        {
+          "kind": "phase",
+          "label": "Validation",
+          "at": "2027-02-15T22:59:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "grandchallenge:owl",
+      "source": "grandchallenge",
+      "kind": "challenge",
+      "title": "Observing What Models Learn",
+      "organizer": null,
+      "conference": null,
+      "url": "https://owl.grand-challenge.org/",
+      "sourceUrl": "https://owl.grand-challenge.org/",
+      "opensAt": null,
+      "deadlines": [
+        {
+          "kind": "phase",
+          "label": "Sanity Check",
+          "at": "2026-12-07T10:19:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
     {
       "id": "grandchallenge:prisma24",
       "source": "grandchallenge",
