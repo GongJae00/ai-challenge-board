@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-01T01:57:18.402Z",
+  "retrievedAt": "2026-12-02T10:48:35.283Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -364,6 +364,25 @@
       ]
     },
     {
+      "id": "devpost:31893",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "conference": null,
+      "url": "https://twilio.devpost.com/",
+      "sourceUrl": "https://twilio.devpost.com/",
+      "opensAt": "2026-12-01T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-26T01:00:00.000Z",
+          "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
       "id": "devpost:31907",
       "source": "devpost",
       "kind": "challenge",
@@ -402,25 +421,6 @@
       ]
     },
     {
-      "id": "devpost:31960",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "organizer": "ML Empowerment Foundation",
-      "conference": null,
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "sourceUrl": "https://ml-build-challenge-4.devpost.com/",
-      "opensAt": "2026-11-01T07:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-02T07:45:00.000Z",
-          "zone": "America/Los_Angeles"
-        }
-      ]
-    },
-    {
       "id": "devpost:31972",
       "source": "devpost",
       "kind": "challenge",
@@ -434,7 +434,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-07T22:00:00.000Z",
+          "at": "2026-12-25T22:00:00.000Z",
           "zone": "America/Indiana/Indianapolis"
         }
       ]
@@ -649,25 +649,6 @@
       ]
     },
     {
-      "id": "devpost:32208",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Agents that act. Systems that answer.",
-      "organizer": "studentchakra",
-      "conference": null,
-      "url": "https://accountable-agents.devpost.com/",
-      "sourceUrl": "https://accountable-agents.devpost.com/",
-      "opensAt": "2026-11-28T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-01T08:30:00.000Z",
-          "zone": "America/New_York"
-        }
-      ]
-    },
-    {
       "id": "devpost:32213",
       "source": "devpost",
       "kind": "challenge",
@@ -797,6 +778,25 @@
           "label": null,
           "at": "2027-02-12T23:00:00.000Z",
           "zone": "America/New_York"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32289",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "delete",
+      "organizer": "Build305",
+      "conference": null,
+      "url": "https://lancerhacks-x-32289.devpost.com/",
+      "sourceUrl": "https://lancerhacks-x-32289.devpost.com/",
+      "opensAt": "2027-02-27T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-28T06:00:00.000Z",
+          "zone": "America/Los_Angeles"
         }
       ]
     }

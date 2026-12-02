@@ -1,6 +1,6 @@
 {
   "source": "grandchallenge",
-  "retrievedAt": "2026-12-01T01:57:18.402Z",
+  "retrievedAt": "2026-12-02T10:48:35.283Z",
   "listings": [
     {
       "id": "grandchallenge:cobra2026",
@@ -54,7 +54,7 @@
         {
           "kind": "phase",
           "label": "Debug",
-          "at": "2026-12-01T23:00:00.000Z",
+          "at": "2026-12-05T23:00:00.000Z",
           "zone": "UTC"
         }
       ]
