@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-02T10:48:35.283Z",
+  "retrievedAt": "2026-12-03T15:03:02.706Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -69,28 +69,6 @@
       ]
     },
     {
-      "id": "openreview:AAAI.org/2027/Workshop/MATH4AI",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "MATH4AI Workshop: Foretelling the Future of AI through Mathematical Foundations - From Learning Architectures to Trustworthy Agents",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://sites.google.com/view/math4aiworkshop2027",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FMATH4AI",
-      "opensAt": "2026-10-04T16:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-02T12:00:00.000Z",
-          "zone": "AoE"
-        }
-      ]
-    },
-    {
       "id": "openreview:AAAI.org/2027/Workshop/MultiRobust",
       "source": "openreview",
       "kind": "cfp",
@@ -108,28 +86,6 @@
           "kind": "submission",
           "label": null,
           "at": "2026-12-19T11:59:00.000Z",
-          "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/NeSy-FM",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "NeSy-FM Workshop @ AAAI 2027: Neuro-Symbolic AI in Large Foundation Models",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://llm-symbol.github.io/NeSy-FM-AAAI2027/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FNeSy-FM",
-      "opensAt": "2026-10-04T16:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-02T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
@@ -153,28 +109,6 @@
           "label": null,
           "at": "2026-12-27T11:00:00.000Z",
           "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/PGAI4E",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "Physics-Governed AI for Energy",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://pgai4e.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FPGAI4E",
-      "opensAt": "2026-10-16T18:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-03T11:59:00.000Z",
-          "zone": "AoE"
         }
       ]
     },

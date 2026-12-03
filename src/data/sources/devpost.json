@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-02T10:48:35.283Z",
+  "retrievedAt": "2026-12-03T15:03:02.706Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -421,6 +421,25 @@
       ]
     },
     {
+      "id": "devpost:31960",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "organizer": "ML Empowerment Foundation",
+      "conference": null,
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "sourceUrl": "https://ml-build-challenge-4.devpost.com/",
+      "opensAt": "2026-11-01T07:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-09T07:45:00.000Z",
+          "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
       "id": "devpost:31972",
       "source": "devpost",
       "kind": "challenge",
@@ -586,7 +605,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-12T04:45:00.000Z",
+          "at": "2026-12-25T04:45:00.000Z",
           "zone": "America/New_York"
         }
       ]
@@ -725,25 +744,6 @@
       ]
     },
     {
-      "id": "devpost:32246",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Fanshawe Hacks",
-      "organizer": "club",
-      "conference": null,
-      "url": "https://fanshawe-hacks.devpost.com/",
-      "sourceUrl": "https://fanshawe-hacks.devpost.com/",
-      "opensAt": "2026-11-25T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-03T05:00:00.000Z",
-          "zone": "America/New_York"
-        }
-      ]
-    },
-    {
       "id": "devpost:32248",
       "source": "devpost",
       "kind": "challenge",
@@ -796,6 +796,25 @@
           "kind": "submission",
           "label": null,
           "at": "2027-02-28T06:00:00.000Z",
+          "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32308",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "FrostByte",
+      "organizer": "Vraelis",
+      "conference": null,
+      "url": "https://frost-byte.devpost.com/",
+      "sourceUrl": "https://frost-byte.devpost.com/",
+      "opensAt": "2027-01-02T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-10T07:45:00.000Z",
           "zone": "America/Los_Angeles"
         }
       ]
