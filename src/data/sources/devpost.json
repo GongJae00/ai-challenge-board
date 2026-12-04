@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-03T15:03:02.706Z",
+  "retrievedAt": "2026-12-04T13:26:42.369Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -246,6 +246,25 @@
           "label": null,
           "at": "2026-12-22T20:00:00.000Z",
           "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:31641",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "AGENTRA 2K26",
+      "organizer": "Innovation Hacks",
+      "conference": null,
+      "url": "https://agentra-2k26.devpost.com/",
+      "sourceUrl": "https://agentra-2k26.devpost.com/",
+      "opensAt": "2026-12-03T18:30:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-12T17:30:00.000Z",
+          "zone": "Asia/Kolkata"
         }
       ]
     },
@@ -744,6 +763,25 @@
       ]
     },
     {
+      "id": "devpost:32246",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Fanshawe Hacks",
+      "organizer": "club",
+      "conference": null,
+      "url": "https://fanshawe-hacks.devpost.com/",
+      "sourceUrl": "https://fanshawe-hacks.devpost.com/",
+      "opensAt": "2026-11-25T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-04T14:00:00.000Z",
+          "zone": "America/New_York"
+        }
+      ]
+    },
+    {
       "id": "devpost:32248",
       "source": "devpost",
       "kind": "challenge",
@@ -814,8 +852,27 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2027-01-10T07:45:00.000Z",
+          "at": "2027-01-17T07:45:00.000Z",
           "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32319",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "ForgeHacks December 2026",
+      "organizer": "ForgeHacks",
+      "conference": null,
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/",
+      "opensAt": "2026-12-20T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-27T17:00:00.000Z",
+          "zone": "America/New_York"
         }
       ]
     }

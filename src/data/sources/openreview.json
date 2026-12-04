@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-03T15:03:02.706Z",
+  "retrievedAt": "2026-12-04T13:26:42.369Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -108,28 +108,6 @@
           "kind": "submission",
           "label": null,
           "at": "2026-12-27T11:00:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/ToM4AI",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "Third Theory of Mind in AI",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://tom4ai.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FToM4AI",
-      "opensAt": "2026-10-07T04:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-03T18:10:00.000Z",
           "zone": "UTC"
         }
       ]
