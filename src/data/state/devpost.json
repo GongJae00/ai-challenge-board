@@ -165,17 +165,6 @@
     }
   },
   {
-    "id": 31667,
-    "dates": "Oct 30 - Dec 04, 2026",
-    "checkedAt": "2026-12-03T15:03:02.706Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-12-04T22:00:00.000Z",
-      "zone": "America/Los_Angeles"
-    }
-  },
-  {
     "id": 31787,
     "dates": "Nov 01 - Dec 26, 2026",
     "checkedAt": "2026-12-02T10:48:35.283Z",
@@ -298,12 +287,12 @@
   },
   {
     "id": 32009,
-    "dates": "Nov 04 - Dec 04, 2026",
-    "checkedAt": "2026-12-02T10:48:35.283Z",
+    "dates": "Nov 04 - Dec 06, 2026",
+    "checkedAt": "2026-12-05T07:40:47.151Z",
     "deadline": {
       "kind": "submission",
       "label": null,
-      "at": "2026-12-05T04:45:00.000Z",
+      "at": "2026-12-07T04:45:00.000Z",
       "zone": "America/New_York"
     }
   },
@@ -437,17 +426,6 @@
       "label": null,
       "at": "2026-12-07T05:00:00.000Z",
       "zone": "Asia/Kolkata"
-    }
-  },
-  {
-    "id": 32246,
-    "dates": "Nov 25 - Dec 04, 2026",
-    "checkedAt": "2026-12-04T13:26:42.369Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-12-04T14:00:00.000Z",
-      "zone": "America/New_York"
     }
   },
   {

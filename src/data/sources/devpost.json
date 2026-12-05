@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-04T13:26:42.369Z",
+  "retrievedAt": "2026-12-05T07:40:47.151Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -288,25 +288,6 @@
       ]
     },
     {
-      "id": "devpost:31667",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Kiroween 2026",
-      "organizer": "Kiro",
-      "conference": null,
-      "url": "https://kiroween.devpost.com/",
-      "sourceUrl": "https://kiroween.devpost.com/",
-      "opensAt": "2026-10-30T07:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-04T22:00:00.000Z",
-          "zone": "America/Los_Angeles"
-        }
-      ]
-    },
-    {
       "id": "devpost:31787",
       "source": "devpost",
       "kind": "challenge",
@@ -329,11 +310,11 @@
       "id": "devpost:31827",
       "source": "devpost",
       "kind": "challenge",
-      "title": "AI for Human Impact: A Global BASIS Hackathon",
-      "organizer": "BASIS Independent Silicon Valley",
+      "title": "AI for Human Impact",
+      "organizer": "AI for Human Impact",
       "conference": null,
-      "url": "https://basisglobalhackathon.devpost.com/",
-      "sourceUrl": "https://basisglobalhackathon.devpost.com/",
+      "url": "https://aiforhumanimpact.devpost.com/",
+      "sourceUrl": "https://aiforhumanimpact.devpost.com/",
       "opensAt": "2027-02-06T08:00:00.000Z",
       "deadlines": [
         {
@@ -529,7 +510,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-05T04:45:00.000Z",
+          "at": "2026-12-07T04:45:00.000Z",
           "zone": "America/New_York"
         }
       ]
@@ -759,25 +740,6 @@
           "label": null,
           "at": "2026-12-07T05:00:00.000Z",
           "zone": "Asia/Kolkata"
-        }
-      ]
-    },
-    {
-      "id": "devpost:32246",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Fanshawe Hacks",
-      "organizer": "club",
-      "conference": null,
-      "url": "https://fanshawe-hacks.devpost.com/",
-      "sourceUrl": "https://fanshawe-hacks.devpost.com/",
-      "opensAt": "2026-11-25T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-04T14:00:00.000Z",
-          "zone": "America/New_York"
         }
       ]
     },
