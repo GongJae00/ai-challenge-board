@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-05T20:26:54.962Z",
+  "retrievedAt": "2026-12-06T07:28:08.671Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -151,8 +151,8 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2027-02-07T07:59:00.000Z",
-          "zone": "UTC"
+          "at": "2027-02-06T11:59:00.000Z",
+          "zone": "AoE"
         }
       ]
     },

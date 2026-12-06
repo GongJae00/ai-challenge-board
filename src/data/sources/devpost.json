@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-05T20:26:54.962Z",
+  "retrievedAt": "2026-12-06T07:28:08.671Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -738,7 +738,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-07T05:00:00.000Z",
+          "at": "2026-12-31T03:15:00.000Z",
           "zone": "Asia/Kolkata"
         }
       ]
@@ -805,7 +805,7 @@
       "source": "devpost",
       "kind": "challenge",
       "title": "FrostByte",
-      "organizer": "Vraelis",
+      "organizer": "FrostByte",
       "conference": null,
       "url": "https://frost-byte.devpost.com/",
       "sourceUrl": "https://frost-byte.devpost.com/",
