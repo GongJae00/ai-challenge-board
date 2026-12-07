@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-06T20:28:15.987Z",
+  "retrievedAt": "2026-12-07T08:02:30.719Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -109,6 +109,50 @@
           "label": null,
           "at": "2026-12-27T11:00:00.000Z",
           "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/ParaCL",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ParaCL 2027: Paralinguistic Understanding and Generation",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://paracl.org/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FParaCL",
+      "opensAt": "2026-12-07T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-04-25T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ParaCL 2027: Paralinguistic Understanding and Generation (ARR)",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://paracl.org/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FParaCL_ARR_Commitment",
+      "opensAt": "2026-12-07T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-06-02T11:59:00.000Z",
+          "zone": "AoE"
         }
       ]
     },

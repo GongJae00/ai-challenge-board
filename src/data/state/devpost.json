@@ -286,17 +286,6 @@
     }
   },
   {
-    "id": 32009,
-    "dates": "Nov 04 - Dec 06, 2026",
-    "checkedAt": "2026-12-05T07:40:47.151Z",
-    "deadline": {
-      "kind": "submission",
-      "label": null,
-      "at": "2026-12-07T04:45:00.000Z",
-      "zone": "America/New_York"
-    }
-  },
-  {
     "id": 32024,
     "dates": "Nov 11 - Dec 11, 2026",
     "checkedAt": "2026-12-05T20:26:54.962Z",
@@ -426,6 +415,17 @@
       "label": null,
       "at": "2026-12-31T15:15:00.000Z",
       "zone": "Asia/Kolkata"
+    }
+  },
+  {
+    "id": 32248,
+    "dates": "Nov 29 - Dec 08, 2026",
+    "checkedAt": "2026-12-07T08:02:30.719Z",
+    "deadline": {
+      "kind": "submission",
+      "label": null,
+      "at": "2026-12-08T07:45:00.000Z",
+      "zone": "America/Los_Angeles"
     }
   },
   {
