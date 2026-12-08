@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-08T01:57:39.864Z",
+  "retrievedAt": "2026-12-08T23:31:54.441Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -21,28 +21,6 @@
           "label": null,
           "at": "2026-12-11T11:59:00.000Z",
           "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/FrontierIR",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "Second Workshop on New Frontiers in Information Retrieval (FrontierIR) at AAAI 2027",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://frontier-ir-workshop.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FFrontierIR",
-      "opensAt": "2026-10-20T04:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-08T15:00:00.000Z",
-          "zone": "UTC"
         }
       ]
     },
@@ -113,6 +91,28 @@
       ]
     },
     {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/AKBC_Shared_Task",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Workshop on Automated Knowledge Base Construction 2027 Shared Task",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://www.akbc.ws/2027/shared-task/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FAKBC_Shared_Task",
+      "opensAt": "2026-11-30T23:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-07-03T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
       "id": "openreview:aclweb.org/ACL/2027/Workshop/FinNLP",
       "source": "openreview",
       "kind": "cfp",
@@ -124,7 +124,7 @@
       },
       "url": "https://sigfintech.github.io/finnlp2027/",
       "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FFinNLP",
-      "opensAt": "2026-12-06T18:30:16.846Z",
+      "opensAt": "2026-12-08T16:20:20.584Z",
       "deadlines": [
         {
           "kind": "submission",
@@ -146,7 +146,7 @@
       },
       "url": "https://sigfintech.github.io/finnlp2027/",
       "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FFinNLP_ARR_Commitment",
-      "opensAt": "2026-12-06T18:30:29.046Z",
+      "opensAt": "2026-12-08T16:20:20.584Z",
       "deadlines": [
         {
           "kind": "submission",

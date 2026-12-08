@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-08T01:57:39.864Z",
+  "retrievedAt": "2026-12-08T23:31:54.441Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -208,6 +208,25 @@
           "label": null,
           "at": "2026-12-18T22:00:00.000Z",
           "zone": "Europe/Paris"
+        }
+      ]
+    },
+    {
+      "id": "devpost:31552",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "organizer": "UGREEN",
+      "conference": null,
+      "url": "https://ugreenhackathon.devpost.com/",
+      "sourceUrl": "https://ugreenhackathon.devpost.com/",
+      "opensAt": "2026-10-22T07:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-16T07:45:00.000Z",
+          "zone": "America/Los_Angeles"
         }
       ]
     },
@@ -649,6 +668,25 @@
       ]
     },
     {
+      "id": "devpost:32228",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "ConstructEd 2026",
+      "organizer": "LeapOn",
+      "conference": null,
+      "url": "https://constructed-2026.devpost.com/",
+      "sourceUrl": "https://constructed-2026.devpost.com/",
+      "opensAt": "2026-12-08T06:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-29T05:45:00.000Z",
+          "zone": "America/Chicago"
+        }
+      ]
+    },
+    {
       "id": "devpost:32230",
       "source": "devpost",
       "kind": "challenge",
@@ -683,25 +721,6 @@
           "label": null,
           "at": "2026-12-31T15:15:00.000Z",
           "zone": "Asia/Kolkata"
-        }
-      ]
-    },
-    {
-      "id": "devpost:32248",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Artificiathon 2026",
-      "organizer": "Monta Vista",
-      "conference": null,
-      "url": "https://artificiathon-2026.devpost.com/",
-      "sourceUrl": "https://artificiathon-2026.devpost.com/",
-      "opensAt": "2026-11-29T08:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-08T07:45:00.000Z",
-          "zone": "America/Los_Angeles"
         }
       ]
     },
