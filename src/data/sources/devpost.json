@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-07T08:02:30.719Z",
+  "retrievedAt": "2026-12-08T01:57:39.864Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -434,7 +434,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-09T07:45:00.000Z",
+          "at": "2026-12-16T07:45:00.000Z",
           "zone": "America/Los_Angeles"
         }
       ]
@@ -455,25 +455,6 @@
           "label": null,
           "at": "2026-12-25T22:00:00.000Z",
           "zone": "America/Indiana/Indianapolis"
-        }
-      ]
-    },
-    {
-      "id": "devpost:31973",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Deck the Pixels",
-      "organizer": "Google",
-      "conference": null,
-      "url": "https://deckthepixels.devpost.com/",
-      "sourceUrl": "https://deckthepixels.devpost.com/",
-      "opensAt": "2026-11-10T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-07T21:00:00.000Z",
-          "zone": "America/New_York"
         }
       ]
     },
@@ -549,25 +530,6 @@
           "kind": "submission",
           "label": null,
           "at": "2027-01-16T02:45:00.000Z",
-          "zone": "America/New_York"
-        }
-      ]
-    },
-    {
-      "id": "devpost:32079",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Learn AR with SPECS",
-      "organizer": "Devpost",
-      "conference": null,
-      "url": "https://learn-specs.devpost.com/",
-      "sourceUrl": "https://learn-specs.devpost.com/",
-      "opensAt": "2026-11-10T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-07T22:00:00.000Z",
           "zone": "America/New_York"
         }
       ]
@@ -763,6 +725,25 @@
       ]
     },
     {
+      "id": "devpost:32272",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "AI Sprouts Winter Hackathon",
+      "organizer": "AI Sprouts",
+      "conference": null,
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "sourceUrl": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "opensAt": "2026-12-12T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-14T01:00:00.000Z",
+          "zone": "America/New_York"
+        }
+      ]
+    },
+    {
       "id": "devpost:32284",
       "source": "devpost",
       "kind": "challenge",
@@ -820,6 +801,25 @@
       ]
     },
     {
+      "id": "devpost:32309",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Codeathon '27",
+      "organizer": "SECE",
+      "conference": null,
+      "url": "https://codeathon-27.devpost.com/",
+      "sourceUrl": "https://codeathon-27.devpost.com/",
+      "opensAt": "2026-12-06T18:30:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-06T18:15:00.000Z",
+          "zone": "Asia/Kolkata"
+        }
+      ]
+    },
+    {
       "id": "devpost:32319",
       "source": "devpost",
       "kind": "challenge",
@@ -835,6 +835,44 @@
           "label": null,
           "at": "2026-12-27T17:00:00.000Z",
           "zone": "America/New_York"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32343",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "organizer": "Open Health AI Collective",
+      "conference": null,
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "sourceUrl": "https://ai-in-finance-investing.devpost.com/",
+      "opensAt": "2026-12-10T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-11T04:45:00.000Z",
+          "zone": "America/New_York"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32350",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "organizer": "Cal Poly San Luis Obispo",
+      "conference": null,
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "sourceUrl": "https://csai-research-winter-26.devpost.com/",
+      "opensAt": "2026-12-08T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-01T01:00:00.000Z",
+          "zone": "America/Los_Angeles"
         }
       ]
     }

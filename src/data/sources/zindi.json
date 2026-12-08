@@ -1,6 +1,6 @@
 {
   "source": "zindi",
-  "retrievedAt": "2026-12-07T08:02:30.719Z",
+  "retrievedAt": "2026-12-08T01:57:39.864Z",
   "listings": [
     {
       "id": "zindi:ai-agents-for-ran-challenge",
@@ -60,6 +60,25 @@
       ]
     },
     {
+      "id": "zindi:farmedge-tinyml-challenge",
+      "source": "zindi",
+      "kind": "challenge",
+      "title": "CSIR-INSTI FarmEdge TinyML Challenge",
+      "organizer": "ITU",
+      "conference": null,
+      "url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+      "sourceUrl": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+      "opensAt": "2026-12-04T16:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "end",
+          "label": null,
+          "at": "2027-03-01T22:00:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
       "id": "zindi:french-embassy-underwater-vessel-noise-challenge",
       "source": "zindi",
       "kind": "challenge",
@@ -73,7 +92,7 @@
         {
           "kind": "end",
           "label": null,
-          "at": "2026-12-13T23:55:00.000Z",
+          "at": "2026-12-13T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
@@ -92,7 +111,7 @@
         {
           "kind": "end",
           "label": null,
-          "at": "2026-12-13T22:00:00.000Z",
+          "at": "2026-12-13T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
@@ -149,7 +168,7 @@
         {
           "kind": "end",
           "label": null,
-          "at": "2026-12-13T22:55:00.000Z",
+          "at": "2026-12-13T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
