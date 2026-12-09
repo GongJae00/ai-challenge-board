@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-08T23:31:54.441Z",
+  "retrievedAt": "2026-12-09T11:15:07.887Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -21,6 +21,28 @@
           "label": null,
           "at": "2026-12-11T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:AAAI.org/2027/Workshop/FrontierIR",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Second Workshop on New Frontiers in Information Retrieval (FrontierIR) at AAAI 2027",
+      "organizer": null,
+      "conference": {
+        "name": "AAAI",
+        "year": 2027
+      },
+      "url": "https://frontier-ir-workshop.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FFrontierIR",
+      "opensAt": "2026-10-20T04:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-09T18:00:00.000Z",
+          "zone": "UTC"
         }
       ]
     },
