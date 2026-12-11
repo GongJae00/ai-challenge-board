@@ -1,5 +1,25 @@
 {
   "source": "drivendata",
-  "retrievedAt": "2026-12-10T02:58:12.348Z",
-  "listings": []
+  "retrievedAt": "2026-12-11T05:51:04.550Z",
+  "listings": [
+    {
+      "id": "drivendata:314",
+      "source": "drivendata",
+      "kind": "challenge",
+      "title": "Data to Discovery: Advancing Space Crops & Astronaut Health",
+      "organizer": "NASA Tournament Lab",
+      "conference": null,
+      "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "sourceUrl": "https://www.drivendata.org/competitions/",
+      "opensAt": "2026-12-10T00:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "end",
+          "label": null,
+          "at": "2027-02-23T23:59:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    }
+  ]
 }

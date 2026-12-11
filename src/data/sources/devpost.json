@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-10T02:58:12.348Z",
+  "retrievedAt": "2026-12-11T05:51:04.550Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -459,25 +459,6 @@
       ]
     },
     {
-      "id": "devpost:31994",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "AI OpenBuild",
-      "organizer": "AI OpenBuild",
-      "conference": null,
-      "url": "https://ai-openbuild.devpost.com/",
-      "sourceUrl": "https://ai-openbuild.devpost.com/",
-      "opensAt": "2026-11-05T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-11T04:45:00.000Z",
-          "zone": "America/New_York"
-        }
-      ]
-    },
-    {
       "id": "devpost:32024",
       "source": "devpost",
       "kind": "challenge",
@@ -782,25 +763,6 @@
       ]
     },
     {
-      "id": "devpost:32309",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "Codeathon '27",
-      "organizer": "SECE",
-      "conference": null,
-      "url": "https://codeathon-27.devpost.com/",
-      "sourceUrl": "https://codeathon-27.devpost.com/",
-      "opensAt": "2026-12-06T18:30:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2027-01-06T18:15:00.000Z",
-          "zone": "Asia/Kolkata"
-        }
-      ]
-    },
-    {
       "id": "devpost:32319",
       "source": "devpost",
       "kind": "challenge",
@@ -839,6 +801,25 @@
       ]
     },
     {
+      "id": "devpost:32348",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "TechFiesta'27",
+      "organizer": "Pune Institute of Computer Technology",
+      "conference": null,
+      "url": "https://techfiesta-27.devpost.com/",
+      "sourceUrl": "https://techfiesta-27.devpost.com/",
+      "opensAt": "2026-12-14T18:30:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-20T11:30:00.000Z",
+          "zone": "Asia/Kolkata"
+        }
+      ]
+    },
+    {
       "id": "devpost:32350",
       "source": "devpost",
       "kind": "challenge",
@@ -853,6 +834,25 @@
           "kind": "submission",
           "label": null,
           "at": "2027-01-01T01:00:00.000Z",
+          "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32360",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Students in AI Build Challenge",
+      "organizer": "Students in AI",
+      "conference": null,
+      "url": "https://students-in-ai-build-challenge.devpost.com/",
+      "sourceUrl": "https://students-in-ai-build-challenge.devpost.com/",
+      "opensAt": "2027-01-09T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-01T07:45:00.000Z",
           "zone": "America/Los_Angeles"
         }
       ]

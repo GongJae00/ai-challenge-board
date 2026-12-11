@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-10T02:58:12.348Z",
+  "retrievedAt": "2026-12-11T05:51:04.550Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -218,6 +218,50 @@
           "kind": "submission",
           "label": null,
           "at": "2027-06-02T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/SIGTURK",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "The Third Meeting of the ACL Special Interest Group on Turkic Languages",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://sigturk.github.io/workshops/2027/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FSIGTURK",
+      "opensAt": "2026-12-10T11:59:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-04-29T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/SIGTURK_ARR_Commitment",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "The Third Meeting of the ACL Special Interest Group on Turkic Languages",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://sigturk.github.io/workshops/2027/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FSIGTURK_ARR_Commitment",
+      "opensAt": "2026-12-10T11:59:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-05-13T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
