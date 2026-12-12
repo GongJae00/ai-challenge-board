@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-11T05:51:04.550Z",
+  "retrievedAt": "2026-12-12T05:52:21.492Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/AI4Research",
@@ -19,7 +19,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-11T11:59:00.000Z",
+          "at": "2026-12-12T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
@@ -483,6 +483,28 @@
           "label": null,
           "at": "2027-01-27T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:NeurIPS.cc/2026/Workshop/A2NetOps",
+      "source": "openreview",
+      "kind": "challenge",
+      "title": "SAPC2: The Second Speech Accessibility Project Challenge",
+      "organizer": null,
+      "conference": {
+        "name": "NeurIPS",
+        "year": 2026
+      },
+      "url": "https://xiuwenz2.github.io/SAPC2-website/",
+      "sourceUrl": "https://openreview.net/group?id=NeurIPS.cc%2F2026%2FWorkshop%2FA2NetOps",
+      "opensAt": "2026-09-25T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2026-12-22T03:59:00.000Z",
+          "zone": "UTC"
         }
       ]
     }
