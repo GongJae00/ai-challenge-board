@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-12T05:52:21.492Z",
+  "retrievedAt": "2026-12-13T04:22:09.045Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -30,12 +30,12 @@
       "conference": null,
       "url": "https://women-in-data-2026.devpost.com/",
       "sourceUrl": "https://women-in-data-2026.devpost.com/",
-      "opensAt": "2026-12-14T23:00:00.000Z",
+      "opensAt": "2027-01-19T23:00:00.000Z",
       "deadlines": [
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-18T16:00:00.000Z",
+          "at": "2027-01-23T16:00:00.000Z",
           "zone": "Europe/Amsterdam"
         }
       ]
@@ -174,25 +174,6 @@
       ]
     },
     {
-      "id": "devpost:31297",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "BUILD 4 ALL",
-      "organizer": "CS4ALL",
-      "conference": null,
-      "url": "https://build4all.devpost.com/",
-      "sourceUrl": "https://build4all.devpost.com/",
-      "opensAt": "2026-12-05T08:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-13T04:00:00.000Z",
-          "zone": "America/Los_Angeles"
-        }
-      ]
-    },
-    {
       "id": "devpost:31480",
       "source": "devpost",
       "kind": "challenge",
@@ -225,7 +206,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-16T07:45:00.000Z",
+          "at": "2026-12-13T07:45:00.000Z",
           "zone": "America/Los_Angeles"
         }
       ]
@@ -816,6 +797,25 @@
           "label": null,
           "at": "2027-01-01T01:00:00.000Z",
           "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32357",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "Innovation AI",
+      "organizer": "Butt Networks",
+      "conference": null,
+      "url": "https://innovation-ai.devpost.com/",
+      "sourceUrl": "https://innovation-ai.devpost.com/",
+      "opensAt": "2027-01-14T19:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "end",
+          "label": null,
+          "at": "2027-01-22T16:00:00.000Z",
+          "zone": "Asia/Karachi"
         }
       ]
     },
