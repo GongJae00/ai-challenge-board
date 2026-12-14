@@ -1,6 +1,6 @@
 {
   "source": "devpost",
-  "retrievedAt": "2026-12-13T04:22:09.045Z",
+  "retrievedAt": "2026-12-14T03:46:04.784Z",
   "listings": [
     {
       "id": "devpost:29135",
@@ -189,25 +189,6 @@
           "label": null,
           "at": "2026-12-18T22:00:00.000Z",
           "zone": "Europe/Paris"
-        }
-      ]
-    },
-    {
-      "id": "devpost:31552",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "UGREEN Hackathon 2026 on AI NAS",
-      "organizer": "UGREEN",
-      "conference": null,
-      "url": "https://ugreenhackathon.devpost.com/",
-      "sourceUrl": "https://ugreenhackathon.devpost.com/",
-      "opensAt": "2026-10-22T07:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-13T07:45:00.000Z",
-          "zone": "America/Los_Angeles"
         }
       ]
     },
@@ -630,25 +611,6 @@
       ]
     },
     {
-      "id": "devpost:32272",
-      "source": "devpost",
-      "kind": "challenge",
-      "title": "AI Sprouts Winter Hackathon",
-      "organizer": "AI Sprouts",
-      "conference": null,
-      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "sourceUrl": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "opensAt": "2026-12-12T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-14T01:00:00.000Z",
-          "zone": "America/New_York"
-        }
-      ]
-    },
-    {
       "id": "devpost:32274",
       "source": "devpost",
       "kind": "challenge",
@@ -702,6 +664,25 @@
           "label": null,
           "at": "2027-02-28T06:00:00.000Z",
           "zone": "America/Los_Angeles"
+        }
+      ]
+    },
+    {
+      "id": "devpost:32296",
+      "source": "devpost",
+      "kind": "challenge",
+      "title": "12 days of AI",
+      "organizer": "Westwood AI Club",
+      "conference": null,
+      "url": "https://12-days-of-ai.devpost.com/",
+      "sourceUrl": "https://12-days-of-ai.devpost.com/",
+      "opensAt": "2026-12-25T06:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-14T05:45:00.000Z",
+          "zone": "America/Chicago"
         }
       ]
     },
@@ -839,21 +820,21 @@
       ]
     },
     {
-      "id": "devpost:32378",
+      "id": "devpost:32390",
       "source": "devpost",
       "kind": "challenge",
-      "title": "Global AI and Robotics Hackathon 2026",
-      "organizer": "IEEE RAS Studendent Branch at COMSAT ATD",
+      "title": "Larpathon",
+      "organizer": "Ronak Sarda",
       "conference": null,
-      "url": "https://aimlhacktathon2026.devpost.com/",
-      "sourceUrl": "https://aimlhacktathon2026.devpost.com/",
-      "opensAt": "2026-12-11T19:00:00.000Z",
+      "url": "https://larpathon1.devpost.com/",
+      "sourceUrl": "https://larpathon1.devpost.com/",
+      "opensAt": "2026-12-21T18:30:00.000Z",
       "deadlines": [
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-13T07:00:00.000Z",
-          "zone": "Asia/Karachi"
+          "at": "2026-12-22T12:30:00.000Z",
+          "zone": "Asia/Kolkata"
         }
       ]
     }

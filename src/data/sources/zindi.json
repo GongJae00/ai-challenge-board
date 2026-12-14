@@ -1,6 +1,6 @@
 {
   "source": "zindi",
-  "retrievedAt": "2026-12-13T04:22:09.045Z",
+  "retrievedAt": "2026-12-14T03:46:04.784Z",
   "listings": [
     {
       "id": "zindi:ai-agents-for-ran-challenge",
@@ -41,25 +41,6 @@
       ]
     },
     {
-      "id": "zindi:dischem-product-data-entichment-challenge",
-      "source": "zindi",
-      "kind": "challenge",
-      "title": "Dis-Chem Product Data Enrichment Challenge",
-      "organizer": null,
-      "conference": null,
-      "url": "https://zindi.world/competitions/dischem-product-data-entichment-challenge",
-      "sourceUrl": "https://zindi.world/competitions/dischem-product-data-entichment-challenge",
-      "opensAt": "2026-11-13T15:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-13T23:59:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
       "id": "zindi:farmedge-tinyml-challenge",
       "source": "zindi",
       "kind": "challenge",
@@ -74,44 +55,6 @@
           "kind": "end",
           "label": null,
           "at": "2027-03-01T22:00:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "zindi:french-embassy-underwater-vessel-noise-challenge",
-      "source": "zindi",
-      "kind": "challenge",
-      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
-      "organizer": null,
-      "conference": null,
-      "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
-      "sourceUrl": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
-      "opensAt": "2026-10-16T12:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-13T23:59:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "zindi:frugal-tonal-asr-challenge-for-fongbe",
-      "source": "zindi",
-      "kind": "challenge",
-      "title": "BENIN Fongbe Tonal ASR Challenge",
-      "organizer": null,
-      "conference": null,
-      "url": "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe",
-      "sourceUrl": "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe",
-      "opensAt": "2026-11-20T21:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-13T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
@@ -150,25 +93,6 @@
           "kind": "end",
           "label": null,
           "at": "2027-02-14T12:00:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "zindi:hotosm-african-highway-segmentation",
-      "source": "zindi",
-      "kind": "challenge",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "organizer": null,
-      "conference": null,
-      "url": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
-      "sourceUrl": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
-      "opensAt": "2026-11-17T16:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-13T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
