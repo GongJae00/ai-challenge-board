@@ -1,6 +1,6 @@
 {
   "source": "zindi",
-  "retrievedAt": "2026-12-14T03:46:04.784Z",
+  "retrievedAt": "2026-12-15T10:03:34.987Z",
   "listings": [
     {
       "id": "zindi:ai-agents-for-ran-challenge",
@@ -55,25 +55,6 @@
           "kind": "end",
           "label": null,
           "at": "2027-03-01T22:00:00.000Z",
-          "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "zindi:GenAI-for-Good-Challenge",
-      "source": "zindi",
-      "kind": "challenge",
-      "title": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
-      "organizer": "IEEE Humanitarian Technologies x UNDP",
-      "conference": null,
-      "url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
-      "sourceUrl": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
-      "opensAt": "2026-11-05T16:30:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-14T04:59:00.000Z",
           "zone": "UTC"
         }
       ]
