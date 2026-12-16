@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-16T05:56:03.723Z",
+  "retrievedAt": "2026-12-16T21:01:06.625Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -531,23 +531,23 @@
       ]
     },
     {
-      "id": "openreview:ICLR.cc/2027/Workshop/F3ML",
+      "id": "openreview:ICLR.cc/2027/Workshop/SpaVLE",
       "source": "openreview",
       "kind": "cfp",
-      "title": "ICLR 2027 Workshop on Formulations for the Future: Machine Learning Theory in the Age of LLMs",
+      "title": "ICLR 2027 Workshop on Space in Vision, Language, and Embodied AI",
       "organizer": null,
       "conference": {
         "name": "ICLR",
         "year": 2027
       },
-      "url": "https://formulationsforthefuture.github.io/",
-      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FF3ML",
-      "opensAt": "2026-12-15T08:00:00.000Z",
+      "url": "https://spavle-iclr-2027.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FSpaVLE",
+      "opensAt": "2026-12-16T11:59:00.000Z",
       "deadlines": [
         {
           "kind": "submission",
           "label": null,
-          "at": "2027-02-02T11:59:00.000Z",
+          "at": "2027-01-26T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
