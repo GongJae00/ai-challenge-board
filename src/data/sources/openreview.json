@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-17T05:48:31.737Z",
+  "retrievedAt": "2026-12-17T17:55:15.396Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -526,6 +526,28 @@
           "kind": "submission",
           "label": null,
           "at": "2027-02-02T12:00:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/F3ML",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ICLR 2027 Workshop on Formulations for the Future: Machine Learning Theory in the Age of LLMs",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://formulationsforthefuture.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FF3ML",
+      "opensAt": "2026-12-17T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-02T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
