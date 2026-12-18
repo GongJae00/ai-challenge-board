@@ -1,6 +1,6 @@
 {
   "source": "signate",
-  "retrievedAt": "2026-12-18T05:16:41.521Z",
+  "retrievedAt": "2026-12-18T17:42:31.802Z",
   "listings": [
     {
       "id": "signate:42024ceef5064aa6a7f463aac3f26fc2",
@@ -16,7 +16,7 @@
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-18T14:59:00.000Z",
+          "at": "2026-12-23T15:00:00.000Z",
           "zone": "JST"
         }
       ]
