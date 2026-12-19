@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-19T05:06:15.580Z",
+  "retrievedAt": "2026-12-19T17:00:31.420Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -43,28 +43,6 @@
           "label": null,
           "at": "2026-12-26T04:59:00.000Z",
           "zone": "UTC"
-        }
-      ]
-    },
-    {
-      "id": "openreview:AAAI.org/2027/Workshop/MultiRobust",
-      "source": "openreview",
-      "kind": "cfp",
-      "title": "AAAI-27 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI",
-      "organizer": null,
-      "conference": {
-        "name": "AAAI",
-        "year": 2027
-      },
-      "url": "https://robust-ai-2027.github.io/aaai27_workshop/",
-      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FMultiRobust",
-      "opensAt": "2026-10-07T11:59:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-19T11:59:00.000Z",
-          "zone": "AoE"
         }
       ]
     },
