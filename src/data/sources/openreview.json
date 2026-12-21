@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-21T05:33:56.683Z",
+  "retrievedAt": "2026-12-21T21:03:09.685Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -43,6 +43,28 @@
           "label": null,
           "at": "2026-12-26T04:59:00.000Z",
           "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "openreview:AAAI.org/2027/Workshop/MIRAI",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "MIRAI: Mechanistic Interpretability for Robust AI Alignment",
+      "organizer": null,
+      "conference": {
+        "name": "AAAI",
+        "year": 2027
+      },
+      "url": "https://mirai-align.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FMIRAI",
+      "opensAt": "2026-12-18T04:05:55.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-04T12:00:00.000Z",
+          "zone": "AoE"
         }
       ]
     },
@@ -487,6 +509,28 @@
       ]
     },
     {
+      "id": "openreview:ICLR.cc/2027/Workshop/Agentic_AI_in_Finance",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ICLR 2027 Workshop on Agentic AI in Finance",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://sites.google.com/view/iclr2027-agentic-finance/home",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FAgentic_AI_in_Finance",
+      "opensAt": "2026-12-21T11:59:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-02T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
       "id": "openreview:ICLR.cc/2027/Workshop/AIWILD",
       "source": "openreview",
       "kind": "cfp",
@@ -509,6 +553,28 @@
       ]
     },
     {
+      "id": "openreview:ICLR.cc/2027/Workshop/BEAM",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://beam-workshop.github.io/beam-workshop-2027/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FBEAM",
+      "opensAt": "2026-12-20T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-01T08:00:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
       "id": "openreview:ICLR.cc/2027/Workshop/F3ML",
       "source": "openreview",
       "kind": "cfp",
@@ -526,6 +592,72 @@
           "kind": "submission",
           "label": null,
           "at": "2027-02-02T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/Goldilocks",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ICLR 2027 Goldilocks Workshop",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://goldilocks-workshop.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FGoldilocks",
+      "opensAt": "2026-12-01T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-02T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/HAI",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "How Agents Investigate: Evaluating Inquiry, Evidence, and Reasoning under Deception",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://how-agents-investigate.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FHAI",
+      "opensAt": "2026-12-21T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-23T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/SafeVoiceAgents",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "SafeVoiceAgents: Safety, Alignment, and Privacy When AI Listens and Speaks",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://safevoiceagents.com/iclr-2027",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FSafeVoiceAgents",
+      "opensAt": "2026-12-20T06:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-26T11:59:00.000Z",
           "zone": "AoE"
         }
       ]
