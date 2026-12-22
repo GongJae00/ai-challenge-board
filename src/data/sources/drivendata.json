@@ -1,6 +1,6 @@
 {
   "source": "drivendata",
-  "retrievedAt": "2026-12-22T06:41:16.958Z",
+  "retrievedAt": "2026-12-22T19:17:29.933Z",
   "listings": [
     {
       "id": "drivendata:314",
@@ -17,6 +17,25 @@
           "kind": "end",
           "label": null,
           "at": "2027-02-23T23:59:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "drivendata:317",
+      "source": "drivendata",
+      "kind": "challenge",
+      "title": "AI & Social Science Prediction League",
+      "organizer": "Agency Fund",
+      "conference": null,
+      "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "sourceUrl": "https://www.drivendata.org/competitions/",
+      "opensAt": "2026-12-15T00:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "end",
+          "label": null,
+          "at": "2028-01-28T23:59:00.000Z",
           "zone": "UTC"
         }
       ]
