@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-21T21:03:09.685Z",
+  "retrievedAt": "2026-12-22T06:41:16.958Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -531,6 +531,28 @@
       ]
     },
     {
+      "id": "openreview:ICLR.cc/2027/Workshop/AIF",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "AI Forgetting: The Intentional and Unintentional Sides of Knowledge Evolution",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://ai-forgetting.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FAIF",
+      "opensAt": "2026-12-22T06:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-01T06:00:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
       "id": "openreview:ICLR.cc/2027/Workshop/AIWILD",
       "source": "openreview",
       "kind": "cfp",
@@ -549,6 +571,28 @@
           "label": null,
           "at": "2027-02-02T12:00:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/APAI",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Agentic Physical AI Workshop",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://agentic-physical-ai.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FAPAI",
+      "opensAt": "2026-12-21T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-01T08:00:00.000Z",
+          "zone": "UTC"
         }
       ]
     },
@@ -703,28 +747,6 @@
           "label": null,
           "at": "2027-01-27T11:59:00.000Z",
           "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:NeurIPS.cc/2026/Workshop/A2NetOps",
-      "source": "openreview",
-      "kind": "challenge",
-      "title": "SAPC2: The Second Speech Accessibility Project Challenge",
-      "organizer": null,
-      "conference": {
-        "name": "NeurIPS",
-        "year": 2026
-      },
-      "url": "https://xiuwenz2.github.io/SAPC2-website/",
-      "sourceUrl": "https://openreview.net/group?id=NeurIPS.cc%2F2026%2FWorkshop%2FA2NetOps",
-      "opensAt": "2026-09-25T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2026-12-22T03:59:00.000Z",
-          "zone": "UTC"
         }
       ]
     }
