@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-23T05:57:18.579Z",
+  "retrievedAt": "2026-12-23T18:58:47.733Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -102,12 +102,12 @@
       },
       "url": "https://neusymbridge.github.io/",
       "sourceUrl": "https://openreview.net/group?id=AAAI.org%2F2027%2FWorkshop%2FNeusymBridge",
-      "opensAt": "2026-10-20T12:00:00.000Z",
+      "opensAt": "2026-10-21T00:59:00.000Z",
       "deadlines": [
         {
           "kind": "submission",
           "label": null,
-          "at": "2026-12-27T11:00:00.000Z",
+          "at": "2027-01-04T00:59:00.000Z",
           "zone": "UTC"
         }
       ]
