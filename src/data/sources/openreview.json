@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-27T05:40:15.814Z",
+  "retrievedAt": "2026-12-27T18:03:19.776Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -615,6 +615,28 @@
           "label": null,
           "at": "2027-02-01T08:00:00.000Z",
           "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/ASBS",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ICLR 2027 Workshop on AI Safety Beyond the Screen: Perception, Reasoning, and Action in the Physical World",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://www.asbs-workshop.org/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FASBS",
+      "opensAt": "2026-12-27T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-01T11:59:00.000Z",
+          "zone": "AoE"
         }
       ]
     },
