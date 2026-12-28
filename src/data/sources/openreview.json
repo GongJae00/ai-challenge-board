@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-28T06:20:38.794Z",
+  "retrievedAt": "2026-12-28T22:24:24.693Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -729,6 +729,28 @@
       ]
     },
     {
+      "id": "openreview:ICLR.cc/2027/Workshop/CogInterp",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Second Workshop on Interpreting Cognition in Deep Learning Models",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://coginterp.github.io/iclr2027/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FCogInterp",
+      "opensAt": "2026-12-28T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-02T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
       "id": "openreview:ICLR.cc/2027/Workshop/EconEvals",
       "source": "openreview",
       "kind": "cfp",
@@ -927,6 +949,28 @@
       ]
     },
     {
+      "id": "openreview:ICLR.cc/2027/Workshop/TACoS",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "ICLR 2027 Workshop on Trusting AI Co-Scientists in Experimental Life Sciences",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://tacos-workshop.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FTACoS",
+      "opensAt": "2026-12-28T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-28T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
       "id": "openreview:ieee.org/ISBI/2027/Workshop/MCA",
       "source": "openreview",
       "kind": "cfp",
@@ -945,6 +989,28 @@
           "label": null,
           "at": "2027-01-27T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:NeurIPS.cc/2026/Workshop/A2NetOps",
+      "source": "openreview",
+      "kind": "challenge",
+      "title": "SAPC2: The Second Speech Accessibility Project Challenge",
+      "organizer": null,
+      "conference": {
+        "name": "NeurIPS",
+        "year": 2026
+      },
+      "url": "https://xiuwenz2.github.io/SAPC2-website/",
+      "sourceUrl": "https://openreview.net/group?id=NeurIPS.cc%2F2026%2FWorkshop%2FA2NetOps",
+      "opensAt": "2026-09-25T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-01-01T03:59:00.000Z",
+          "zone": "UTC"
         }
       ]
     }
