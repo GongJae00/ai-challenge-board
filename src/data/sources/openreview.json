@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-29T07:00:56.270Z",
+  "retrievedAt": "2026-12-29T19:55:37.409Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -725,6 +725,28 @@
           "label": null,
           "at": "2027-02-02T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/CAO",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Catch, Adapt, and Operate Reliability under drift and beyond: closing the loop for reliable AI after deployment",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://cao-ws.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FCAO",
+      "opensAt": "2026-12-29T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-04T13:00:00.000Z",
+          "zone": "UTC"
         }
       ]
     },
