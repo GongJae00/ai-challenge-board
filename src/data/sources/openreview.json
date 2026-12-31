@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-31T06:14:18.979Z",
+  "retrievedAt": "2026-12-31T19:49:00.309Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -108,6 +108,28 @@
           "kind": "submission",
           "label": null,
           "at": "2027-07-03T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/BioNLP",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "The 26th Biomedical Natural Language Processing Workshop",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://krobertslab.github.io/websites/bionlp2027/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FBioNLP",
+      "opensAt": "2026-12-31T15:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-04-12T11:59:00.000Z",
           "zone": "AoE"
         }
       ]

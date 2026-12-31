@@ -1,26 +1,7 @@
 {
   "source": "tianchi",
-  "retrievedAt": "2026-12-31T06:14:18.979Z",
+  "retrievedAt": "2026-12-31T19:49:00.309Z",
   "listings": [
-    {
-      "id": "tianchi:532510",
-      "source": "tianchi",
-      "kind": "challenge",
-      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-      "organizer": null,
-      "conference": null,
-      "url": "https://tianchi.aliyun.com/competition/entrance/532510",
-      "sourceUrl": "https://tianchi.aliyun.com/competition/entrance/532510",
-      "opensAt": "2026-09-30T16:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "end",
-          "label": null,
-          "at": "2026-12-31T15:59:59.000Z",
-          "zone": "Asia/Shanghai"
-        }
-      ]
-    },
     {
       "id": "tianchi:532512",
       "source": "tianchi",

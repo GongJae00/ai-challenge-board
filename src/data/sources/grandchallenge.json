@@ -1,6 +1,6 @@
 {
   "source": "grandchallenge",
-  "retrievedAt": "2026-12-31T06:14:18.979Z",
+  "retrievedAt": "2026-12-31T19:49:00.309Z",
   "listings": [
     {
       "id": "grandchallenge:cobra2026",
@@ -17,6 +17,25 @@
           "kind": "phase",
           "label": "Validation",
           "at": "2027-02-15T22:59:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "grandchallenge:lunovo26",
+      "source": "grandchallenge",
+      "kind": "challenge",
+      "title": "Lung Nodule Volumetry 2026 Challenge",
+      "organizer": null,
+      "conference": null,
+      "url": "https://lunovo26.grand-challenge.org/",
+      "sourceUrl": "https://lunovo26.grand-challenge.org/",
+      "opensAt": null,
+      "deadlines": [
+        {
+          "kind": "phase",
+          "label": "Phase 3 - Clinical coffee break data",
+          "at": "2027-01-31T11:00:00.000Z",
           "zone": "UTC"
         }
       ]
