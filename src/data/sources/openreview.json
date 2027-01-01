@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2026-12-31T19:49:00.309Z",
+  "retrievedAt": "2027-01-01T06:48:35.285Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -87,6 +87,50 @@
           "label": null,
           "at": "2027-01-04T00:59:00.000Z",
           "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/AKBC",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Workshop on Automated Knowledge Base Construction 2027",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://www.akbc.ws/2027/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FAKBC",
+      "opensAt": "2026-12-31T23:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-04-20T11:59:00.000Z",
+          "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/AKBC_ARR_Commitment",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Workshop on Automated Knowledge Base Construction 2027",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://www.akbc.ws/2027/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FAKBC_ARR_Commitment",
+      "opensAt": "2026-12-31T23:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-04-21T11:59:00.000Z",
+          "zone": "AoE"
         }
       ]
     },
@@ -285,6 +329,28 @@
           "label": null,
           "at": "2027-06-02T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/PrivateNLP",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Eighth Workshop on Privacy in Natural Language Processing",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/PrivateNLP",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FPrivateNLP",
+      "opensAt": "2027-01-01T05:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-05-15T05:00:00.000Z",
+          "zone": "UTC"
         }
       ]
     },
@@ -1033,28 +1099,6 @@
           "label": null,
           "at": "2027-01-27T11:59:00.000Z",
           "zone": "AoE"
-        }
-      ]
-    },
-    {
-      "id": "openreview:NeurIPS.cc/2026/Workshop/A2NetOps",
-      "source": "openreview",
-      "kind": "challenge",
-      "title": "SAPC2: The Second Speech Accessibility Project Challenge",
-      "organizer": null,
-      "conference": {
-        "name": "NeurIPS",
-        "year": 2026
-      },
-      "url": "https://xiuwenz2.github.io/SAPC2-website/",
-      "sourceUrl": "https://openreview.net/group?id=NeurIPS.cc%2F2026%2FWorkshop%2FA2NetOps",
-      "opensAt": "2026-09-25T05:00:00.000Z",
-      "deadlines": [
-        {
-          "kind": "submission",
-          "label": null,
-          "at": "2027-01-01T03:59:00.000Z",
-          "zone": "UTC"
         }
       ]
     }
