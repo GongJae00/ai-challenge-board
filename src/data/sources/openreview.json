@@ -1,6 +1,6 @@
 {
   "source": "openreview",
-  "retrievedAt": "2027-01-01T06:48:35.285Z",
+  "retrievedAt": "2027-01-01T19:49:11.849Z",
   "listings": [
     {
       "id": "openreview:AAAI.org/2027/Workshop/BioAI_Together",
@@ -399,6 +399,50 @@
       ]
     },
     {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/XAI4Who",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "First workshop on Audience-Aware Explainability for Language Technologies",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://xai4who.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FXAI4Who",
+      "opensAt": "2027-01-01T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-03-22T00:00:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
+      "id": "openreview:aclweb.org/ACL/2027/Workshop/XAI4Who_ARR_Commitment",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "First Workshop on Audience-Aware Explainability for Language Technologies",
+      "organizer": null,
+      "conference": {
+        "name": "ACL",
+        "year": 2027
+      },
+      "url": "https://xai4who.github.io/",
+      "sourceUrl": "https://openreview.net/group?id=aclweb.org%2FACL%2F2027%2FWorkshop%2FXAI4Who_ARR_Commitment",
+      "opensAt": "2027-01-01T12:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-03-29T14:00:00.000Z",
+          "zone": "UTC"
+        }
+      ]
+    },
+    {
       "id": "openreview:aclweb.org/NAACL/2027/Workshop/AIRCom",
       "source": "openreview",
       "kind": "cfp",
@@ -769,6 +813,28 @@
           "label": null,
           "at": "2027-02-01T11:59:00.000Z",
           "zone": "AoE"
+        }
+      ]
+    },
+    {
+      "id": "openreview:ICLR.cc/2027/Workshop/BAG",
+      "source": "openreview",
+      "kind": "cfp",
+      "title": "Barbarians at the Gate (BAG): AI for system design and autonomous optimization",
+      "organizer": null,
+      "conference": {
+        "name": "ICLR",
+        "year": 2027
+      },
+      "url": "https://bauplanlabs.github.io/BAG-workshop/",
+      "sourceUrl": "https://openreview.net/group?id=ICLR.cc%2F2027%2FWorkshop%2FBAG",
+      "opensAt": "2027-01-01T08:00:00.000Z",
+      "deadlines": [
+        {
+          "kind": "submission",
+          "label": null,
+          "at": "2027-02-02T19:59:00.000Z",
+          "zone": "UTC"
         }
       ]
     },
